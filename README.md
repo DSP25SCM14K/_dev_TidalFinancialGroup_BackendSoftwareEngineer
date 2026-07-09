@@ -19,4 +19,4 @@ Static GitHub Pages portfolio for the Tidal Financial Group Backend Software Eng
 
 ## Live Site
 
-GitHub Pages will be enabled from the `main` branch after publishing.
+https://dsp25scm14k.github.io/_dev_TidalFinancialGroup_BackendSoftwareEngineer/
