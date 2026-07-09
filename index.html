@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Dev Kumar portfolio for backend software engineering, .NET services, trading systems, market data, and real-time financial platforms."
+    />
+    <title>Dev Kumar | Backend Software Engineer</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" as="image" href="assets/fintech-backend-hero-v2.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="mesh-canvas" aria-hidden="true"></canvas>
+
+    <header class="site-header" aria-label="Primary navigation">
+      <a class="brand-mark" href="#top" aria-label="Dev Kumar home">
+        <span class="brand-glyph">DK</span>
+        <span class="brand-copy">
+          <strong>Dev Kumar</strong>
+          <span>Backend / .NET systems</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Page sections">
+        <a href="#systems">Systems</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero-section" aria-labelledby="hero-title">
+        <div class="hero-media" aria-hidden="true">
+          <img src="assets/fintech-backend-hero-v2.png" alt="" />
+          <div class="hero-shade"></div>
+        </div>
+        <div class="hero-content reveal">
+          <p class="eyebrow">Backend Software Engineer</p>
+          <h1 id="hero-title">Trading systems built for speed, clarity, and trust.</h1>
+          <p class="hero-subtitle">
+            I build C#/.NET backend services, real-time APIs, data pipelines, and transactional
+            platforms that keep financial decisions moving cleanly from market signal to user action.
+          </p>
+          <div class="dynamic-line" aria-live="polite">
+            <span>Current focus:</span>
+            <strong id="dynamic-text">market data normalization</strong>
+          </div>
+          <div class="hero-actions" aria-label="Profile links">
+            <a class="action-link primary" href="#projects">View Projects</a>
+            <a class="action-link" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+            <a class="action-link" href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a>
+            <a class="action-link" href="mailto:devkumar.dklv@gmail.com">Email</a>
+          </div>
+        </div>
+
+        <div class="signal-panel reveal" aria-label="Engineering metrics">
+          <div>
+            <span class="metric-value" data-count="40">0</span>
+            <span class="metric-label">percent faster APIs</span>
+          </div>
+          <div>
+            <span class="metric-value" data-count="9999">0</span>
+            <span class="metric-label">uptime basis points</span>
+          </div>
+          <div>
+            <span class="metric-value" data-count="10000">0</span>
+            <span class="metric-label">users scaled</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-band" id="systems" aria-labelledby="systems-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">System Shape</p>
+          <h2 id="systems-title">Real-time backend work, drawn as a production path.</h2>
+          <p>
+            The strongest systems feel calm under load: clear contracts, resilient event flow,
+            well-indexed data, and observability that makes defects easier to isolate.
+          </p>
+        </div>
+
+        <div class="system-diagram reveal" aria-label="Backend trading platform diagram">
+          <div class="diagram-rail">
+            <article class="diagram-node source">
+              <span class="node-icon">01</span>
+              <h3>Market Inputs</h3>
+              <p>Bloomberg-style feeds, FIX-like payloads, CME data, REST events, and reference data.</p>
+            </article>
+            <article class="diagram-node normalize">
+              <span class="node-icon">02</span>
+              <h3>Normalize</h3>
+              <p>Schema validation, retry handling, idempotency, and message enrichment before fan-out.</p>
+            </article>
+            <article class="diagram-node services">
+              <span class="node-icon">03</span>
+              <h3>.NET Services</h3>
+              <p>ASP.NET Core APIs, gRPC contracts, background workers, dependency injection, and tests.</p>
+            </article>
+            <article class="diagram-node state">
+              <span class="node-icon">04</span>
+              <h3>State Layer</h3>
+              <p>PostgreSQL, SQL Server, EF Core, Redis cache, transactions, migrations, and indexes.</p>
+            </article>
+            <article class="diagram-node consumers">
+              <span class="node-icon">05</span>
+              <h3>Live Consumers</h3>
+              <p>SignalR dashboards, internal operations, trading insights, reporting, and audit workflows.</p>
+            </article>
+          </div>
+          <div class="diagram-notes">
+            <div>
+              <strong>Failure posture</strong>
+              <span>retries, idempotent writes, queue backpressure, telemetry-first debugging</span>
+            </div>
+            <div>
+              <strong>Data posture</strong>
+              <span>clean models, query plans, stored procedures where useful, and measured latency</span>
+            </div>
+            <div>
+              <strong>Delivery posture</strong>
+              <span>small releases, CI/CD, unit coverage, integration tests, and readable contracts</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-band craft-band" aria-labelledby="craft-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">How I Work</p>
+          <h2 id="craft-title">I like the patient work behind fast systems.</h2>
+          <p>
+            Read the trace. Reproduce the edge case. Tighten the model. Prove the fix under load.
+            The work is at its best when a noisy stream becomes a dependable product surface.
+          </p>
+        </div>
+
+        <div class="craft-grid reveal">
+          <article class="craft-item">
+            <span>trace</span>
+            <h3>Debug from evidence</h3>
+            <p>Logs, metrics, payload samples, and query plans guide the first move before code changes.</p>
+          </article>
+          <article class="craft-item">
+            <span>shape</span>
+            <h3>Design for change</h3>
+            <p>Contracts, background jobs, and data boundaries stay explicit so systems can evolve cleanly.</p>
+          </article>
+          <article class="craft-item">
+            <span>prove</span>
+            <h3>Verify the path</h3>
+            <p>Tests, rollout signals, and operational feedback close the loop after every release.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-band" id="experience" aria-labelledby="experience-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Experience</p>
+          <h2 id="experience-title">Production backend impact across real-time and transactional systems.</h2>
+        </div>
+        <div class="timeline" id="experience-list" aria-live="polite"></div>
+      </section>
+
+      <section class="section-band" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Projects</p>
+          <h2 id="projects-title">Source-backed work across trading, backend systems, AI, cloud, and low-level computing.</h2>
+        </div>
+        <div class="project-toolbar reveal" aria-label="Project filters">
+          <button type="button" class="filter-button active" data-filter="all">All</button>
+          <button type="button" class="filter-button" data-filter="trading">Trading</button>
+          <button type="button" class="filter-button" data-filter="backend">Backend</button>
+          <button type="button" class="filter-button" data-filter="systems">Systems</button>
+          <button type="button" class="filter-button" data-filter="ai">AI</button>
+          <button type="button" class="filter-button" data-filter="mobile">Mobile</button>
+        </div>
+        <div class="project-grid" id="project-grid" aria-live="polite"></div>
+      </section>
+
+      <section class="section-band split-section" aria-labelledby="proof-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Publication</p>
+          <h2 id="proof-title">Research habits that carry into engineering.</h2>
+          <p>
+            Published IEEE work on movie recommendation systems, with feature engineering and an improved
+            error function. The same habit shows up in backend work: isolate signal, measure behavior, and
+            keep improving the model.
+          </p>
+          <div class="inline-actions">
+            <a class="action-link" href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">Paper</a>
+            <a class="action-link" href="https://github.com/devthedevil/Comparative-Study-of-Movie-Recommendation-System/blob/main/Netflix_Movie.ipynb" target="_blank" rel="noreferrer">Source</a>
+            <a class="action-link" href="https://drive.google.com/file/d/1rayr6Cht6quyLUJOXWOAcBi_rxQp2Ol0/view" target="_blank" rel="noreferrer">Certificate</a>
+          </div>
+        </div>
+        <div class="education-panel reveal">
+          <h2>Education</h2>
+          <div>
+            <strong>Illinois Institute of Technology</strong>
+            <span>M.S., Computer Science</span>
+          </div>
+          <div>
+            <strong>National Institute of Technology Calicut</strong>
+            <span>B.S., Computer Science</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-band contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Ready to build dependable backend systems for financial workflows.</h2>
+          <p>Chicago, IL | +1-312-532-8223 | devkumar.dklv@gmail.com</p>
+          <div class="inline-actions">
+            <a class="action-link primary" href="mailto:devkumar.dklv@gmail.com">Email Dev</a>
+            <a class="action-link" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+            <a class="action-link" href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
